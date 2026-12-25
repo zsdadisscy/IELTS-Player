@@ -1,0 +1,40 @@
+# ===== 音频及临时下载文件（不上传） =====
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.aac
+*.ogg
+*.wma
+*.opus
+*.aiff
+*.aif
+*.part
+雅思王听力音频/
+
+# ===== 参考 PDF 及生成的清单（版权/体积原因不上传） =====
+*.pdf
+参考文本PDF/
+音频清单.csv
+音频清单.xlsx
+~$*
+
+# ===== 打包产物（体积过大，可在 GitHub Releases 发布） =====
+*.exe
+build/
+dist/
+*.spec
+
+# ===== Python 缓存与虚拟环境 =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# ===== 编辑器与系统文件 =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
